@@ -3,7 +3,7 @@ set -euo pipefail
 
 repo_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 fixture_source="$repo_root/fixtures/issue-2014"
-work_root="${GCL_WORK_DIR:-$HOME/workspace/gcl-2014-reproduction}"
+work_root="${REPRO_2014_WORK_DIR:-$HOME/workspace/gcl-2014-reproduction}"
 upstream=https://github.com/firecow/gitlab-ci-local.git
 baseline=ee59143a698245ac96614579ddafd8c96da9c618
 helper_image=firecow/gitlab-ci-local-util@sha256:1dc43cf4d8a4637a7da45eb95e14a97c750fbc9f1d45099bbd9f8ad6f0830778
