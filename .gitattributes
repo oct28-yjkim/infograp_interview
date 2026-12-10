@@ -1,0 +1,2 @@
+/reproduce-2014.sh text eol=lf
+/fixtures/issue-2014/* text eol=lf
